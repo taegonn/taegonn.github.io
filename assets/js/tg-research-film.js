@@ -1,0 +1,1 @@
+const researchFilm=document.querySelector(".tg-film-player video"),playFilm=document.querySelector(".tg-film-play");researchFilm.controls=!1,playFilm.hidden=!1,playFilm.addEventListener("click",()=>{playFilm.hidden=!0,researchFilm.controls=!0,researchFilm.focus({preventScroll:!0}),researchFilm.play().catch(()=>{})},{once:!0});
