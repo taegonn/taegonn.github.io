@@ -50,22 +50,24 @@ stylesheet: tg-home.css
       {% assign figure = site.data.paper_figures[paper.doi] %}
       {% assign figure_title = figure.short_title | default: paper.title %}
       <article class="tg-paper-highlight" aria-labelledby="tg-paper-title-{{ forloop.index }}">
-        {% if figure %}
+        {% if figure.image %}
           {% assign local_figure = figure.image | prepend: '/assets/img/papers/' | relative_url %}
-          <a class="tg-paper-image" href="{{ local_figure }}" aria-label="Enlarge figure for {{ figure_title | escape }}">
+          {% assign full_figure = figure.full_image | default: figure.image | prepend: '/assets/img/papers/' | relative_url %}
+          <a class="tg-paper-image" href="{{ full_figure }}" aria-label="Enlarge {{ figure.figure_name | escape }} for {{ figure_title | escape }}">
             <img src="{{ local_figure }}" alt="{{ figure.alt | escape }}" width="{{ figure.width }}" height="{{ figure.height }}" loading="lazy" decoding="async">
           </a>
         {% endif %}
         <div class="tg-paper-description">
           <p class="tg-paper-journal">{{ paper.venue | escape }} · {{ paper.year }}</p>
           <h3 id="tg-paper-title-{{ forloop.index }}"><a href="{{ paper.url | escape }}">{{ figure_title | escape }}</a></h3>
-          {% if figure %}
+          {% if figure.caption %}
             <p class="tg-paper-takeaway">{{ figure.caption | escape }}</p>
-            {% if figure.original_image %}
-              <a class="tg-paper-source" href="{{ figure.original_image | relative_url }}">Original graphical abstract <span aria-hidden="true">↗</span></a>
-            {% elsif figure.figure_url and figure.figure_url != paper.url %}
-              <a class="tg-paper-source" href="{{ figure.figure_url | escape }}">Figure source <span aria-hidden="true">↗</span></a>
-            {% endif %}
+          {% endif %}
+          {% if figure.source_url %}
+            <p class="tg-paper-source">
+              <a href="{{ figure.source_url | escape }}">{{ figure.figure_name | escape }}{% if figure.credit %} · {{ figure.credit | escape }}{% endif %} <span aria-hidden="true">↗</span></a>
+              {% if figure.license_url %} · <a href="{{ figure.license_url | escape }}">{{ figure.license_name | escape }}</a>{% endif %}
+            </p>
           {% endif %}
         </div>
       </article>
