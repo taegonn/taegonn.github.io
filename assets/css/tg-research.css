@@ -125,13 +125,14 @@
   overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: 3px;
-  background: #fbfaf6;
+  background: #fff;
 }
 
 .tg-pub-graphic img {
+  display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   object-fit: contain;
 }
 
