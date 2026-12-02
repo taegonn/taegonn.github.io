@@ -18,7 +18,9 @@
     <script src="{{ '/assets/js/tg-theme.js' | relative_url }}" defer></script>
     {% if page.stylesheet %}
     <link rel="stylesheet" href="{{ page.stylesheet | prepend: '/assets/css/' | relative_url }}" />
-    {% endif %}
+    {% endif %} {% for stylesheet in page.stylesheets %}
+    <link rel="stylesheet" href="{{ stylesheet | prepend: '/assets/css/' | relative_url }}" />
+    {% endfor %}
   </head>
   <body>
     <a class="tg-skip" href="#main-content">Skip to content</a>

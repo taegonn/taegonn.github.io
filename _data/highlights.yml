@@ -1,18 +1,24 @@
+- title: Continuous REM muscle activity and clinical conversion
+  journal: Sleep Medicine
+  year: 2025
+  image: Continuous_RWA.jpg
+  width: 1735
+  height: 886
+  alt: Comparison of continuous and epoch-based scoring, with ROC curves and disease-free survival estimates.
+  finding: Continuous scoring of REM sleep without atonia predicted later phenoconversion better than the epoch-based measures compared in this iRBD cohort.
+  stat: "0.89"
+  stat_caption: AUC for continuous scoring with chin and forearm EMG
+  url: https://doi.org/10.1016/j.sleep.2025.03.013
+
 - title: Muscle activity across sleep stages and disease progression in iRBD
   journal: Sleep
   year: 2026
   image: Basal_EMG_amplitude.jpg
   width: 624
   height: 316
+  alt: Chin muscle activity by sleep stage, with curves comparing time to phenoconversion.
+  finding: Higher chin muscle activity in N2, N3, and REM sleep with atonia was associated with a higher risk of phenoconversion.
   url: https://doi.org/10.1093/sleep/zsaf415
-
-- title: Continuous measures of REM sleep without atonia and clinical conversion
-  journal: Sleep Medicine
-  year: 2025
-  image: Continuous_RWA.jpg
-  width: 1735
-  height: 886
-  url: https://doi.org/10.1016/j.sleep.2025.03.013
 
 - title: Delta–gamma coupling during phasic REM sleep in iRBD
   journal: Sleep
@@ -20,4 +26,6 @@
   image: Enhanced_delta_gamma_PAC.jpg
   width: 624
   height: 393
+  alt: EEG coupling maps, scalp distributions, and comparisons between study groups.
+  finding: During phasic REM sleep, people with iRBD showed stronger delta–gamma coupling than healthy controls.
   url: https://doi.org/10.1093/sleep/zsae258

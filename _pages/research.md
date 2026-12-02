@@ -14,7 +14,7 @@ stylesheet: tg-research.css
 </header>
 
 <div class="tg-research-topics">
-  <section class="tg-research-topic">
+  <section class="tg-research-topic" id="clinical-trajectories">
     <h2>Clinical trajectories in iRBD</h2>
     <div>
       <p>I model changes in motor, cognitive, and mood symptoms that can precede a neurodegenerative diagnosis in people with iRBD. I combine repeated clinical assessments with brain MRI and sleep recordings to examine how those symptom trajectories relate to brain structure and function.</p>
@@ -22,14 +22,14 @@ stylesheet: tg-research.css
     </div>
   </section>
 
-  <section class="tg-research-topic">
+  <section class="tg-research-topic" id="brain-circuits">
     <h2>Brain circuits in Parkinson’s disease</h2>
     <div>
       <p>I use structural, diffusion, and functional MRI to study how changes in brain circuits relate to motor and non-motor symptoms over time. My work also uses representation learning to examine whether patterns in 3D brain MRI reflect differences in clinical progression.</p>
     </div>
   </section>
 
-  <section class="tg-research-topic">
+  <section class="tg-research-topic" id="sleep-and-eeg">
     <h2>Sleep and EEG biomarkers</h2>
     <div>
       <p>I develop quantitative measures from sleep studies and EEG and test how they relate to later clinical outcomes in iRBD. One line of work measures muscle activity during REM and non-REM sleep to identify features associated with disease progression.</p>
