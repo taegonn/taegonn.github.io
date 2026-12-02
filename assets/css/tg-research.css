@@ -1,0 +1,111 @@
+.tg-research-topics,
+.tg-pub-section {
+  border-block-start: 1px solid var(--ink);
+}
+
+.tg-research-topic {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+  gap: 1.25rem 3rem;
+  align-items: start;
+  padding-block: clamp(1.75rem, 4vw, 3rem);
+  border-block-end: 1px solid var(--rule);
+}
+
+.tg-research-topic h2,
+.tg-pub-section h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+.tg-research-topic p {
+  max-width: 66ch;
+  margin: 0;
+  color: var(--muted);
+}
+
+.tg-research-topic a,
+.tg-page-head > .tg-text-link {
+  display: inline-block;
+  margin-block-start: 0.85rem;
+}
+
+.tg-research-more {
+  margin-block: 1.5rem 0;
+}
+
+.tg-pub-section + .tg-pub-section {
+  margin-block-start: clamp(2.75rem, 7vw, 5rem);
+}
+
+.tg-pub-section h2 {
+  margin-block: 1.4rem 1.1rem;
+}
+
+.tg-pub-year {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 0.75rem 1.5rem;
+  padding-block-start: 1.3rem;
+  border-block-start: 1px solid var(--rule);
+}
+
+.tg-pub-year h3 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tg-pub-list {
+  display: grid;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0 0 1.4rem;
+  list-style: none;
+}
+
+.tg-pub-item + .tg-pub-item {
+  padding-block-start: 1.2rem;
+  border-block-start: 1px solid var(--rule);
+}
+
+.tg-pub-item h4 {
+  margin: 0 0 0.45rem;
+  font-size: 1.08rem;
+  font-weight: 650;
+  line-height: 1.42;
+}
+
+.tg-pub-item h4 a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.16em;
+}
+
+.tg-pub-item h4 a:hover,
+.tg-pub-item h4 a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.tg-pub-authors,
+.tg-pub-citation {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.tg-pub-authors strong {
+  color: var(--ink);
+}
+
+@media (max-width: 40rem) {
+  .tg-research-topic,
+  .tg-pub-year {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
