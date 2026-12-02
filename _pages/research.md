@@ -10,30 +10,36 @@ stylesheet: tg-research.css
 
 <header class="tg-page-head">
   <h1>Research</h1>
-  <p>How do the early signs of neurodegeneration change over time? I study this question in isolated REM sleep behavior disorder (iRBD) and Parkinson’s disease using clinical follow-up, brain imaging, and sleep recordings.</p>
+  <p>Why do patients who look similar at their first visit follow different courses? I study how repeat measurements can reveal where those trajectories begin to diverge.</p>
 </header>
 
 <div class="tg-research-topics">
-  <section class="tg-research-topic" id="clinical-trajectories">
-    <h2>Clinical trajectories in iRBD</h2>
+  <section class="tg-research-topic" id="sleep-and-eeg">
+    <h2>Measuring what sleep scores miss</h2>
     <div>
-      <p>I model changes in motor, cognitive, and mood symptoms that can precede a neurodegenerative diagnosis in people with iRBD. I combine repeated clinical assessments with brain MRI and sleep recordings to examine how those symptom trajectories relate to brain structure and function.</p>
+      <p>In isolated REM sleep behavior disorder (iRBD), muscle activity of different durations can receive the same conventional score. I measured cumulative duration during REM sleep and found that it carried information about which participants later developed a clinically defined neurodegenerative disorder.</p>
+      <a class="tg-text-link" href="https://doi.org/10.1016/j.sleep.2025.03.013">Continuous REM muscle activity study</a>
+    </div>
+  </section>
+  <section class="tg-research-topic" id="clinical-trajectories">
+    <h2>Following the same person over time</h2>
+    <div>
+      <p>Predicting a later diagnosis leaves an open question. Were patients further along at baseline, or were they changing faster? In a collaborative longitudinal EEG study, we looked for different patterns and stages of change. I also model how motor, cognitive, and mood symptoms develop across visits.</p>
       <a class="tg-text-link" href="https://doi.org/10.1038/s41531-026-01499-1">Longitudinal EEG study in iRBD</a>
     </div>
   </section>
 
   <section class="tg-research-topic" id="brain-circuits">
-    <h2>Brain circuits in Parkinson’s disease</h2>
+    <h2>Relating trajectories to brain circuits</h2>
     <div>
-      <p>I use structural, diffusion, and functional MRI to study how changes in brain circuits relate to motor and non-motor symptoms over time. My work also uses representation learning to examine whether patterns in 3D brain MRI reflect differences in clinical progression.</p>
+      <p>I use structural, diffusion, and functional MRI to examine how differences in brain anatomy and connectivity relate to symptom progression in iRBD and Parkinson’s disease.</p>
     </div>
   </section>
 
-  <section class="tg-research-topic" id="sleep-and-eeg">
-    <h2>Sleep and EEG biomarkers</h2>
+  <section class="tg-research-topic">
+    <h2>What should we measure next?</h2>
     <div>
-      <p>I develop quantitative measures from sleep studies and EEG and test how they relate to later clinical outcomes in iRBD. One line of work measures muscle activity during REM and non-REM sleep to identify features associated with disease progression.</p>
-      <a class="tg-text-link" href="https://doi.org/10.1093/sleep/zsaf415">Muscle activity across sleep stages</a>
+      <p>For doctoral research, I want to build and validate models that combine measurements across visits, test what drives differences in progression, and identify which additional measurement would best reduce uncertainty about an individual’s course.</p>
     </div>
   </section>
 </div>

@@ -1,118 +1,79 @@
 ---
 layout: tg-academic
 permalink: /
-description: Tae-Gon Noh is a researcher at Seoul National University Hospital studying early neurodegeneration with longitudinal clinical data, MRI, EEG, and sleep recordings.
-stylesheets:
-  - tg-home.css
-  - tg-featured-publications.css
+description: Tae-Gon Noh studies why patients with similar clinical findings follow different neurodegenerative trajectories.
+stylesheet: tg-home.css
 ---
 
-<section class="tg-home-hero" aria-labelledby="tg-name">
-  <div class="tg-hero-copy">
-    <p class="tg-kicker">Clinical neuroscience</p>
-    <h1 id="tg-name">Tae-Gon Noh</h1>
-    <p class="tg-local-name" lang="ko">노태곤</p>
-    <p class="tg-hero-lead">The early course of neurodegeneration</p>
-    <p class="tg-hero-summary">
-      I use MRI, EEG, sleep recordings, and clinical follow-up to study early changes in isolated REM sleep behavior disorder (iRBD) and Parkinson’s disease.
+<section class="tg-story-hero" aria-labelledby="tg-story-question">
+  <div class="tg-story-intro">
+    <p class="tg-story-name">Tae-Gon Noh <span lang="ko">노태곤</span></p>
+    <h1 id="tg-story-question">Why do similar patients progress differently?</h1>
+    <p class="tg-story-summary">
+      I study early neurodegeneration across repeated visits. My work connects sleep physiology, EEG, and brain circuitry to the clinical course of iRBD and Parkinson’s disease.
     </p>
+    <p class="tg-story-affiliation">
+      Researcher, Seoul National University Hospital<br>
+      Research collaborator, <a href="https://sites.google.com/usc.edu/nidll/about">USC NIDLL</a>
+    </p>
+    <a class="tg-text-link" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
   </div>
   <figure class="tg-research-film">
-    <video
-      aria-label="Research overview"
-      aria-describedby="tg-research-film-description"
-      controls
-      playsinline
-      preload="none"
-      poster="{{ '/assets/img/tg-research-overview-poster.jpg' | relative_url }}"
-      width="1280"
-      height="720"
-    >
-      <source src="{{ '/assets/video/tg-research-overview.mp4' | relative_url }}" type="video/mp4">
-      <a href="{{ '/assets/video/tg-research-overview.mp4' | relative_url }}">Open the research video</a>
-    </video>
-    <figcaption>
-      <strong>Research overview · 17 sec</strong>
-      <span id="tg-research-film-description">AI-generated illustrations of brain imaging, sleep recordings, and clinical follow-up.</span>
-    </figcaption>
-  </figure>
-  <div class="tg-home-details">
-    <ul class="tg-affiliations">
-      <li><strong>Researcher</strong> at Seoul National University Hospital (ENSLAB)</li>
-      <li><strong>Research collaborator</strong> with the <a href="https://sites.google.com/usc.edu/nidll/about">NIDLL</a> at the University of Southern California</li>
-    </ul>
-    <div class="tg-actions">
-      <a class="tg-button" href="#tg-papers-title">Selected publications <span aria-hidden="true">↓</span></a>
-      <a class="tg-text-link" href="{{ '/research/' | relative_url }}">Explore research <span aria-hidden="true">→</span></a>
+    <div class="tg-film-player">
+      <video
+        aria-label="Why do similar patients progress differently? Research film"
+        aria-describedby="tg-story-film-caption"
+        controls
+        playsinline
+        preload="none"
+        poster="{{ '/assets/img/tg-research-story-poster.jpg' | relative_url }}"
+        width="1280"
+        height="720"
+      >
+        <source src="{{ '/assets/video/tg-research-story.mp4' | relative_url }}" type="video/mp4">
+        <track kind="descriptions" src="{{ '/assets/video/tg-research-story.vtt' | relative_url }}" srclang="en" label="English visual descriptions">
+        <a href="{{ '/assets/video/tg-research-story.mp4' | relative_url }}">Open the research film</a>
+      </video>
+      <button class="tg-film-play" type="button" hidden><span aria-hidden="true">▶</span> Play film</button>
     </div>
-  </div>
+    <figcaption id="tg-story-film-caption"><strong>Research film · 32 sec</strong> &nbsp; From a sleep measure to what we should measure next.</figcaption>
+  </figure>
 </section>
 
-<section class="tg-section tg-featured-publications" aria-labelledby="tg-papers-title">
+<section class="tg-section tg-publication-highlights" aria-labelledby="tg-papers-title">
   <div class="tg-section-heading">
-    <h2 id="tg-papers-title">Selected publications</h2>
-    <a class="tg-text-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+    <h2 id="tg-papers-title">Publication highlights</h2>
+    <a class="tg-text-link" href="{{ '/publications/' | relative_url }}">Full citations <span aria-hidden="true">→</span></a>
   </div>
-  <div class="tg-featured-grid">
-    {% for item in site.data.highlights %}
-      {% assign figure_url = item.image | prepend: '/assets/img/' | relative_url %}
-      <article class="tg-featured-article" aria-labelledby="tg-highlight-{{ forloop.index }}">
-        <a class="tg-featured-graphic" href="{{ figure_url }}" aria-describedby="tg-highlight-{{ forloop.index }}">
-          <img src="{{ figure_url }}" alt="{{ item.alt | escape }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy" decoding="async">
-          <span class="tg-featured-caption">View full-size figure <span aria-hidden="true">↗</span></span>
-        </a>
-        <div class="tg-featured-copy">
-          <p class="tg-kicker">{{ item.journal | escape }} · {{ item.year }}</p>
-          <h3 id="tg-highlight-{{ forloop.index }}">{{ item.title | escape }}</h3>
-          <p class="tg-featured-finding">{{ item.finding | escape }}</p>
-          {% if item.stat %}
-            <p class="tg-featured-stat">
-              <strong>{{ item.stat }}</strong>
-              <span>{{ item.stat_caption | escape }}</span>
-            </p>
+  <div class="tg-paper-gallery">
+    {% for paper in site.data.publications.peer_reviewed %}
+      {% assign figure = site.data.paper_figures[paper.doi] %}
+      {% assign figure_title = figure.short_title | default: paper.title %}
+      <article class="tg-paper-highlight" aria-labelledby="tg-paper-title-{{ forloop.index }}">
+        {% if figure %}
+          {% assign local_figure = figure.image | prepend: '/assets/img/papers/' | relative_url %}
+          <a class="tg-paper-image" href="{{ local_figure }}" aria-label="Enlarge figure for {{ figure_title | escape }}">
+            <img src="{{ local_figure }}" alt="{{ figure.alt | escape }}" width="{{ figure.width }}" height="{{ figure.height }}" loading="lazy" decoding="async">
+          </a>
+        {% endif %}
+        <div class="tg-paper-description">
+          <p class="tg-paper-journal">{{ paper.venue | escape }} · {{ paper.year }}</p>
+          <h3 id="tg-paper-title-{{ forloop.index }}"><a href="{{ paper.url | escape }}">{{ figure_title | escape }}</a></h3>
+          {% if figure %}
+            <p class="tg-paper-takeaway">{{ figure.caption | escape }}</p>
+            {% if figure.original_image %}
+              <a class="tg-paper-source" href="{{ figure.original_image | relative_url }}">Original graphical abstract <span aria-hidden="true">↗</span></a>
+            {% elsif figure.figure_url and figure.figure_url != paper.url %}
+              <a class="tg-paper-source" href="{{ figure.figure_url | escape }}">Figure source <span aria-hidden="true">↗</span></a>
+            {% endif %}
           {% endif %}
-          <a class="tg-text-link" href="{{ item.url }}" aria-describedby="tg-highlight-{{ forloop.index }}">Read article <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     {% endfor %}
   </div>
 </section>
 
-<section class="tg-section" aria-labelledby="tg-research-title">
-  <div class="tg-section-heading">
-    <h2 id="tg-research-title">How I study progression</h2>
-    <a class="tg-text-link" href="{{ '/research/' | relative_url }}">Research overview <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="tg-research-pathways">
-    <article>
-      <a class="tg-pathway-link" href="{{ '/research/' | relative_url }}#brain-circuits">
-        <img src="{{ '/assets/img/tg-research-mri.jpg' | relative_url }}" alt="" width="720" height="540" loading="lazy" decoding="async">
-        <div class="tg-pathway-copy">
-          <h3>Brain imaging <span aria-hidden="true">→</span></h3>
-          <p>Study structural and functional changes in brain circuits in Parkinson’s disease.</p>
-        </div>
-      </a>
-    </article>
-    <article>
-      <a class="tg-pathway-link" href="{{ '/research/' | relative_url }}#sleep-and-eeg">
-        <img src="{{ '/assets/img/tg-research-eeg.jpg' | relative_url }}" alt="" width="720" height="540" loading="lazy" decoding="async">
-        <div class="tg-pathway-copy">
-          <h3>Sleep and EEG <span aria-hidden="true">→</span></h3>
-          <p>Quantify features of sleep physiology and brain activity that may help predict clinical progression.</p>
-        </div>
-      </a>
-    </article>
-    <article>
-      <a class="tg-pathway-link" href="{{ '/research/' | relative_url }}#clinical-trajectories">
-        <img src="{{ '/assets/img/tg-research-followup.jpg' | relative_url }}" alt="" width="720" height="540" loading="lazy" decoding="async">
-        <div class="tg-pathway-copy">
-          <h3>Clinical follow-up <span aria-hidden="true">→</span></h3>
-          <p>Study how motor, cognitive, and mood symptoms change across visits in iRBD.</p>
-        </div>
-      </a>
-    </article>
-  </div>
-</section>
+<script src="{{ '/assets/js/tg-research-film.js' | relative_url }}" defer></script>
 
 <script type="application/ld+json">
   {

@@ -103,9 +103,51 @@
   color: var(--ink);
 }
 
+.tg-pub-item-visual {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, 16rem);
+  gap: 1rem 1.5rem;
+  align-items: start;
+}
+
+.tg-pub-takeaway {
+  margin-block-start: 0.7rem;
+  color: var(--muted);
+  font-size: 0.91rem;
+}
+
+.tg-pub-graphic {
+  margin: 0;
+}
+
+.tg-pub-graphic > a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: #fbfaf6;
+}
+
+.tg-pub-graphic img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.tg-pub-graphic figcaption {
+  margin-block-start: 0.3rem;
+  font-size: 0.75rem;
+}
+
 @media (max-width: 40rem) {
   .tg-research-topic,
+  .tg-pub-item-visual,
   .tg-pub-year {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tg-pub-graphic {
+    max-width: 22rem;
   }
 }

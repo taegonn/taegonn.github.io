@@ -1,0 +1,89 @@
+10.1093/sleep/zsag248:
+  short_title: EEG features and phenoconversion
+  image: co-eeg-hazard.png
+  width: 1200
+  height: 675
+  alt: Forest plot of hazard ratios for phenoconversion. Periodic 4–8 Hz power, 1.342 (95% CI 1.1–1.6). Aperiodic offset, 7.457 (95% CI 2.6–21.3).
+  caption: Both posterior 4–8 Hz power and aperiodic offset were associated with later phenoconversion.
+  figure_url: https://academic.oup.com/sleep/advance-article-abstract/doi/10.1093/sleep/zsag248/8802182
+10.1016/j.sleep.2026.108968:
+  short_title: Muscle activity in RBD walkers
+  image: co-walker-emg.png
+  width: 1200
+  height: 675
+  alt: REM electromyographic amplitude was 3.6 microvolts in non-walkers and 6.7 microvolts in RBD-walkers.
+  caption: Participants with ambulatory dream enactment had higher REM muscle activity.
+  figure_url: https://www.sciencedirect.com/science/article/abs/pii/S1389945726002078
+10.1038/s41531-026-01499-1:
+  short_title: Longitudinal EEG subtypes
+  image: co-eeg-subtypes.png
+  width: 1200
+  height: 675
+  alt: Phenoconversion was observed in 0 of 51 participants in EEG Subtype 1 and 19 of 64 in EEG Subtype 2.
+  caption: During follow-up, 19 of 64 participants in Subtype 2 converted, compared with 0 of 51 in Subtype 1.
+  figure_url: https://www.nature.com/articles/s41531-026-01499-1/figures/3
+10.1093/sleep/zsaf415:
+  short_title: Chin muscle activity across sleep stages
+  image: first-basal-emg.png
+  width: 960
+  height: 540
+  alt:
+    Three sleep stages with higher phenoconversion risk at higher baseline chin EMG. Reported p values were 0.049 for N2, 0.017 for N3 and 0.003 for REM with preserved
+    atonia.
+  caption: Higher chin EMG in N2, N3, and REM with preserved atonia was associated with phenoconversion.
+  figure_url: https://academic.oup.com/sleep/article-abstract/49/4/zsaf415/8407679
+  original_image: /assets/img/Basal_EMG_amplitude.jpg
+10.1016/j.sleep.2026.108811:
+  short_title: Diagnostic cutoffs for REM muscle activity
+  image: first-rwa-cutoffs.png
+  width: 960
+  height: 540
+  alt:
+    Four percentage cutoff estimates and their 95% confidence intervals. Chin plus forearm 3-second scoring had a 36.2% cutoff, 30-second scoring 21.2%, chin tonic
+    6.5%, and continuous chin scoring 7.1%.
+  caption: Cutoff estimates differed by scoring method in the Korean derivation cohort.
+  figure_url: https://pubmed.ncbi.nlm.nih.gov/41619414/
+10.1016/j.sleep.2025.106724:
+  short_title: Brain networks during phasic REM
+  image: co-phasic-rem-network.png
+  width: 1200
+  height: 675
+  alt: Brain-network panel from the graphical abstract showing gamma-band connections found to be stronger during phasic REM in iRBD.
+  caption: The gamma-band subnetwork was more strongly connected in iRBD during phasic REM sleep.
+  figure_url: https://www.sciencedirect.com/science/article/pii/S1389945725003995
+10.1016/j.parkreldis.2025.107956:
+  short_title: Blink timing during visual attention
+  image: co-blink-latency.png
+  width: 1200
+  height: 675
+  alt: In the late task window, reported blink latency was 1529 milliseconds in healthy controls and 1549 milliseconds in the iRBD group.
+  caption: Reported blink latency was 20 ms longer in iRBD during the late task window.
+  figure_url: https://www.sciencedirect.com/science/article/pii/S1353802025006972
+10.1016/j.sleep.2025.03.013:
+  short_title: Continuous REM muscle activity
+  image: first-crwa-auc.png
+  width: 960
+  height: 540
+  alt: Phenoconversion AUCs from baseline REM recordings. Continuous CRWA% 0.89, Any SINBAR 0.82, Any AASM 0.78, Phasic SINBAR 0.59, and Phasic AASM 0.51.
+  caption: Continuous scoring had the highest AUC among the five phenoconversion measures compared.
+  figure_url: https://www.sciencedirect.com/science/article/pii/S1389945725001303
+  original_image: /assets/img/Continuous_RWA.jpg
+10.1093/sleep/zsae258:
+  short_title: Delta–gamma coupling during REM
+  image: first-phasic-pac.png
+  width: 960
+  height: 540
+  alt:
+    EEG electrode schematic showing higher phasic REM delta–gamma coupling in iRBD than in controls at frontal F3 and F4, temporal T3, and occipital O1, Oz and
+    O2.
+  caption: During phasic REM, participants with iRBD showed greater delta–gamma coupling at these electrodes.
+  figure_url: https://academic.oup.com/sleep/article/48/4/zsae258/7863709
+  original_image: /assets/img/Enhanced_delta_gamma_PAC.jpg
+10.1093/sleep/zsae308:
+  short_title: Attention signals and phenoconversion
+  image: co-cue-p3.png
+  width: 1200
+  height: 675
+  alt: Cue-evoked P3 amplitude was 0.128 microvolts in people who did not convert and 0.952 microvolts in people who later converted.
+  caption: The cue-evoked P3 response was larger in participants who later developed an alpha-synucleinopathy.
+  figure_url: https://academic.oup.com/sleep/article/48/3/zsae308/7933886

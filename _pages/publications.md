@@ -27,13 +27,32 @@ stylesheet: tg-research.css
         <h3>{{ year.name }}</h3>
         <ul class="tg-pub-list" role="list">
           {% for paper in year.items %}
-            <li class="tg-pub-item">
-              <h4><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h4>
-              <p class="tg-pub-authors">{{ paper.authors | escape | replace: "Noh TG", "<strong>Noh TG</strong>" }}.</p>
-              <p class="tg-pub-citation">
-                <cite>{{ paper.venue | escape }}</cite>.
-                {{ paper.year }}{% if paper.volume %}, {{ paper.volume }}{% if paper.issue %} ({{ paper.issue }}){% endif %}{% endif %}{% if paper.pages %}, {{ paper.pages }}{% endif %}{% if paper.abstract_number %}, abstract {{ paper.abstract_number }}{% endif %}.
-              </p>
+            {% assign figure = site.data.paper_figures[paper.doi] %}
+            <li class="tg-pub-item{% if figure %} tg-pub-item-visual{% endif %}">
+              <div>
+                <h4><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h4>
+                <p class="tg-pub-authors">{{ paper.authors | escape | replace: "Noh TG", "<strong>Noh TG</strong>" }}.</p>
+                <p class="tg-pub-citation">
+                  <cite>{{ paper.venue | escape }}</cite>.
+                  {{ paper.year }}{% if paper.volume %}, {{ paper.volume }}{% if paper.issue %} ({{ paper.issue }}){% endif %}{% endif %}{% if paper.pages %}, {{ paper.pages }}{% endif %}{% if paper.abstract_number %}, abstract {{ paper.abstract_number }}{% endif %}.
+                </p>
+                {% if figure %}
+                  <p class="tg-pub-takeaway">{{ figure.caption | escape }}</p>
+                {% endif %}
+              </div>
+              {% if figure %}
+                {% assign local_figure = figure.image | prepend: '/assets/img/papers/' | relative_url %}
+                <figure class="tg-pub-graphic">
+                  <a href="{{ local_figure }}" aria-label="Enlarge figure for {{ figure.short_title | escape }}">
+                    <img src="{{ local_figure }}" alt="{{ figure.alt | escape }}" width="{{ figure.width }}" height="{{ figure.height }}" loading="lazy" decoding="async">
+                  </a>
+                  {% if figure.original_image %}
+                    <figcaption><a href="{{ figure.original_image | relative_url }}">Original graphical abstract <span aria-hidden="true">↗</span></a></figcaption>
+                  {% elsif figure.figure_url and figure.figure_url != paper.url %}
+                    <figcaption><a href="{{ figure.figure_url | escape }}">Figure source <span aria-hidden="true">↗</span></a></figcaption>
+                  {% endif %}
+                </figure>
+              {% endif %}
             </li>
           {% endfor %}
         </ul>
