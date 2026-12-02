@@ -1,4 +1,11 @@
 peer_reviewed:
+  - title: Periodic oscillatory slowing and aperiodic broadband shifts in isolated REM sleep behavior disorder are associated with phenoconversion
+    authors: Lee EG, Noh TG, Byun JI, Sunwoo JS, Shin JH, Kim HJ, Jung KY
+    venue: Sleep
+    year: 2026
+    pages: "zsag248"
+    doi: 10.1093/sleep/zsag248
+    url: https://doi.org/10.1093/sleep/zsag248
   - title: Clinical, behavioral, and physiological characteristics of isolated rapid eye movement sleep behavior disorder patients with ambulatory dream enactment behaviors
     authors: Kim SM, Noh TG, Byun JI, Sunwoo JS, Shin JW, Kim TJ, Jun JS, Schenck CH, Jung KY
     venue: Sleep Medicine
@@ -7,8 +14,17 @@ peer_reviewed:
     pages: "108968"
     doi: 10.1016/j.sleep.2026.108968
     url: https://doi.org/10.1016/j.sleep.2026.108968
-  - title: Basal electromyographic amplitude in REM and NREM sleep as a predictor of disease progression in isolated REM sleep behavior disorder
-    authors: Noh TG, St. Louis EK, Jung KY, et al
+  - title: Longitudinal resting-state EEG–based modeling predicts phenoconversion and delineates heterogeneity in isolated REM sleep behavior disorder
+    authors: Yook S, Shin JW, Noh TG, Park G, Bae S, Choi KM, Shin JH, Kim HJ, Toga AW, Jung KY, Kim H
+    venue: npj Parkinson’s Disease
+    year: 2026
+    volume: "12"
+    issue: "1"
+    pages: "293"
+    doi: 10.1038/s41531-026-01499-1
+    url: https://doi.org/10.1038/s41531-026-01499-1
+  - title: Basal electromyographic amplitude in rapid eye movement (REM) and non-rapid eye movement (NREM) sleep as a predictor of disease progression in isolated REM sleep behavior disorder
+    authors: Noh TG, Byun JI, St Louis EK, Jung KY
     venue: Sleep
     year: 2026
     volume: "49"

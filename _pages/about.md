@@ -1,114 +1,107 @@
 ---
-layout: about
+layout: tg-academic
 permalink: /
-description: Tae-Gon Noh (노태곤) is an M.S. candidate in Neuroscience at Seoul National University studying medical AI, sleep physiology, and neurodegenerative disease progression.
-selected_papers: false
-social: false
-announcements:
-  enabled: false
-latest_posts:
-  enabled: false
+description: Tae-Gon Noh is a researcher at Seoul National University Hospital studying early neurodegeneration with longitudinal clinical data, MRI, EEG, and sleep recordings.
 ---
 
-<style>
-  header.post-header,
-  .post-title {
-    display: none !important;
+<section class="tg-hero" aria-labelledby="tg-name">
+  <div class="tg-hero-copy">
+    <p class="tg-kicker">Clinical neuroscience</p>
+    <h1 id="tg-name">Tae-Gon Noh</h1>
+    <p class="tg-local-name" lang="ko">노태곤</p>
+    <p class="tg-hero-lead">The early course of neurodegeneration</p>
+    <p class="tg-hero-summary">
+      I study how early signs of neurodegeneration change over time and which measurements help predict later clinical outcomes. My work combines longitudinal clinical data,
+      brain MRI, EEG, and sleep recordings in isolated REM sleep behavior disorder (iRBD) and Parkinson’s disease.
+    </p>
+    <ul class="tg-affiliations">
+      <li><strong>Researcher</strong> at Seoul National University Hospital (ENSLAB)</li>
+      <li><strong>Research collaborator</strong> with the <a href="https://sites.google.com/usc.edu/nidll/about">NIDLL</a> at the University of Southern California</li>
+    </ul>
+    <div class="tg-actions">
+      <a class="tg-button" href="{{ '/research/' | relative_url }}">Explore research <span aria-hidden="true">→</span></a>
+      <a class="tg-text-link" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="tg-hero-media">
+    <img
+      src="{{ '/assets/img/tg-profile-20260608.jpg' | relative_url }}"
+      width="1220"
+      height="1466"
+      fetchpriority="high"
+      alt="Tae-Gon Noh speaking at a lectern"
+    >
+  </div>
+</section>
+
+<section class="tg-section" aria-labelledby="tg-research-title">
+  <div class="tg-section-heading">
+    <h2 id="tg-research-title">Research</h2>
+    <a class="tg-text-link" href="{{ '/research/' | relative_url }}">Research overview <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="tg-grid tg-themes">
+    <article>
+      <h3>Clinical trajectories in iRBD</h3>
+      <p>I study how motor, cognitive, and mood symptoms change before clinical conversion and how those trajectories relate to brain structure and function.</p>
+    </article>
+    <article>
+      <h3>Brain circuits in Parkinson’s disease</h3>
+      <p>I use multimodal MRI to examine how changes in brain circuits relate to motor and non-motor symptoms over time.</p>
+    </article>
+    <article>
+      <h3>Sleep and EEG biomarkers</h3>
+      <p>I develop quantitative measures of REM sleep and brain activity to characterize iRBD and investigate predictors of clinical conversion.</p>
+    </article>
+  </div>
+</section>
+
+<section class="tg-section" aria-labelledby="tg-papers-title">
+  <div class="tg-section-heading">
+    <h2 id="tg-papers-title">Selected publications</h2>
+    <a class="tg-text-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="tg-grid">
+    {% for item in site.data.highlights %}
+      <article class="tg-paper-card">
+        <a href="{{ item.url }}" class="tg-paper-link">
+          <div class="tg-paper-figure">
+            <img src="{{ item.image | prepend: '/assets/img/' | relative_url }}" alt="" width="{{ item.width }}" height="{{ item.height }}" loading="lazy" decoding="async">
+          </div>
+          <div class="tg-paper-copy">
+            <p class="tg-kicker">{{ item.journal }} · {{ item.year }}</p>
+            <h3>{{ item.title }} <span aria-hidden="true">↗</span></h3>
+          </div>
+        </a>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": {{ '/' | absolute_url | append: '#tae-gon-noh' | jsonify }},
+    "name": "Tae-Gon Noh",
+    "alternateName": ["노태곤", "TG Noh", "Tae Gon Noh", "taegonn"],
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ '/assets/img/tg-profile-20260608.jpg' | absolute_url | jsonify }},
+    "email": {{ site.data.socials.email | prepend: 'mailto:' | jsonify }},
+    "jobTitle": "Researcher",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Seoul National University Hospital"
+    },
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Seoul National University"},
+      {"@type": "CollegeOrUniversity", "name": "Pusan National University"}
+    ],
+    "sameAs": [
+      {{ site.data.socials.scholar_userid | prepend: 'https://scholar.google.com/citations?user=' | jsonify }},
+      {{ site.data.socials.orcid_id | prepend: 'https://orcid.org/' | jsonify }},
+      {{ site.data.socials.linkedin_username | prepend: 'https://www.linkedin.com/in/' | append: '/' | jsonify }},
+      {{ site.data.socials.github_username | prepend: 'https://github.com/' | jsonify }}
+    ],
+    "knowsAbout": ["Disease progression", "Sleep physiology", "Neurodegeneration", "Neuroimaging", "Electrophysiology"]
   }
-</style>
-
-{% include tg-academic-style.html %}
-
-<div class="tg-page tg-home">
-  <section class="tg-hero">
-    <div>
-      <div class="tg-kicker">Medical AI, sleep physiology, and clinical neuroscience</div>
-      <h1 class="tg-hero-name">Tae-Gon Noh</h1>
-      <p class="tg-hero-local-name" lang="ko">노태곤</p>
-      <p class="tg-hero-role">M.S. candidate in Neuroscience, Seoul National University</p>
-      <p class="tg-hero-summary">
-        I study quantitative biomarkers and disease progression in prodromal neurodegenerative disease, using multimodal sleep, electrophysiology, neuroimaging, and clinical data.
-      </p>
-      <nav class="tg-links" aria-label="Academic profiles">
-        <a href="https://scholar.google.com/citations?user=gZOAJD4AAAAJ&hl=en">Google Scholar</a>
-        <a href="https://orcid.org/0009-0001-1388-0903">ORCID</a>
-        <a href="https://www.linkedin.com/in/tae-gon-noh-778857318/">LinkedIn</a>
-        <a href="https://github.com/taegonn">GitHub</a>
-      </nav>
-    </div>
-    <div class="tg-hero-media">
-      <img class="tg-portrait" src="{{ '/assets/img/tg-profile-20260608.jpg' | relative_url }}" alt="Tae-Gon Noh">
-    </div>
-  </section>
-
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://taegonn.github.io/#tae-gon-noh",
-      "name": "Tae-Gon Noh",
-      "alternateName": ["노태곤", "TG Noh", "Tae Gon Noh", "taegonn"],
-      "givenName": "Tae-Gon",
-      "familyName": "Noh",
-      "url": "https://taegonn.github.io/",
-      "image": "https://taegonn.github.io/assets/img/tg-profile-20260608.jpg",
-      "email": "mailto:ghgh3110@snu.ac.kr",
-      "jobTitle": "M.S. candidate in Neuroscience",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "Seoul National University",
-        "url": "https://en.snu.ac.kr/"
-      },
-      "alumniOf": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Pusan National University",
-          "url": "https://www.pusan.ac.kr/eng/Main.do"
-        }
-      ],
-      "sameAs": [
-        "https://scholar.google.com/citations?user=gZOAJD4AAAAJ&hl=en",
-        "https://orcid.org/0009-0001-1388-0903",
-        "https://www.linkedin.com/in/tae-gon-noh-778857318/",
-        "https://github.com/taegonn"
-      ],
-      "knowsAbout": [
-        "Medical AI",
-        "Sleep physiology",
-        "Clinical neuroscience",
-        "Neurodegenerative disease progression",
-        "Electrophysiology"
-      ]
-    }
-  </script>
-
-  <section class="tg-section">
-    <div class="tg-section-head">
-      <h2>Highlights & Selected Works</h2>
-      <p class="tg-section-note">Recent and representative outputs.</p>
-    </div>
-    <div class="tg-feed-wrap">
-      <div class="tg-feed-toolbar">
-        <strong>Selected work feed</strong>
-        <span>{{ site.data.highlights | size }} items</span>
-      </div>
-      <div class="tg-feed" tabindex="0">
-        {% for item in site.data.highlights %}
-          <article class="tg-work-card">
-            <img src="{{ item.image | prepend: '/assets/img/' | relative_url }}" alt="{{ item.alt }}">
-            <div>
-              <p class="tg-work-title">
-                {% if item.url %}
-                  <a href="{{ item.url }}">{{ item.title }}</a>
-                {% else %}
-                  {{ item.title }}
-                {% endif %}
-              </p>
-              <p class="tg-work-meta">{{ item.meta }}</p>
-            </div>
-          </article>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
-</div>
+</script>

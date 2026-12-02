@@ -63,6 +63,10 @@ if (/gem 'al_math',\s*:git =>/.test(gemfile)) {
 
 for (const forbiddenPath of ["_includes", "_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
   if (exists(forbiddenPath)) {
+    // The personal site layout does not shadow an al-folio component.
+    if (forbiddenPath === "_layouts" && fs.readdirSync(path.join(root, forbiddenPath)).every((name) => name === "tg-academic.html")) {
+      continue;
+    }
     failures.push(`Starter must not own core component path \`${forbiddenPath}\`; move ownership to the corresponding gem.`);
   }
 }
