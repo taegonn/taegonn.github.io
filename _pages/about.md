@@ -18,26 +18,31 @@ stylesheet: tg-home.css
     </p>
     <a class="tg-text-link" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
   </div>
-  <figure class="tg-research-film">
-    <div class="tg-film-player">
-      <video
-        aria-label="Why do similar patients progress differently? Research film"
-        aria-describedby="tg-story-film-caption"
-        controls
-        playsinline
-        preload="none"
-        poster="{{ '/assets/img/tg-research-story-poster.jpg' | relative_url }}"
-        width="1280"
-        height="720"
-      >
-        <source src="{{ '/assets/video/tg-research-story.mp4' | relative_url }}" type="video/mp4">
-        <track kind="descriptions" src="{{ '/assets/video/tg-research-story.vtt' | relative_url }}" srclang="en" label="English visual descriptions">
-        <a href="{{ '/assets/video/tg-research-story.mp4' | relative_url }}">Open the research film</a>
-      </video>
-      <button class="tg-film-play" type="button" hidden><span aria-hidden="true">▶</span> Play film</button>
-    </div>
-    <figcaption id="tg-story-film-caption"><strong>Research film · 32 sec</strong> &nbsp; From a sleep measure to what we should measure next.</figcaption>
-  </figure>
+  <img class="tg-story-portrait" src="{{ '/assets/img/tg-profile-20260608.jpg' | relative_url }}" alt="Tae-Gon Noh speaking at a lectern" width="1220" height="1466">
+</section>
+
+<section class="tg-section tg-research-film" id="research-film" aria-labelledby="tg-film-title">
+  <header class="tg-film-intro">
+    <h2 id="tg-film-title">What should we measure next?</h2>
+    <p id="tg-film-summary">Two patients can have similar symptoms at their first visit. I use EEG, brain imaging, and clinical follow-up to study whether their paths diverge because they started at different disease stages or because one is progressing faster.</p>
+  </header>
+  <div class="tg-film-player">
+    <video
+      aria-label="What should we measure next? A 15-second silent research film"
+      aria-describedby="tg-film-summary"
+      controls
+      playsinline
+      preload="none"
+      poster="{{ '/assets/img/tg-research-abstract-15s.jpg' | relative_url }}"
+      width="1280"
+      height="720"
+    >
+      <source src="{{ '/assets/video/tg-research-abstract-15s.mp4' | relative_url }}" type="video/mp4">
+      <track kind="descriptions" src="{{ '/assets/video/tg-research-abstract-15s.vtt' | relative_url }}" srclang="en" label="English visual descriptions">
+      <a href="{{ '/assets/video/tg-research-abstract-15s.mp4' | relative_url }}">Open the 15-second research film</a>
+    </video>
+    <button class="tg-film-play" type="button" hidden><span aria-hidden="true">▶</span> Play film · 15 sec</button>
+  </div>
 </section>
 
 <section class="tg-section tg-publication-highlights" aria-labelledby="tg-papers-title">
