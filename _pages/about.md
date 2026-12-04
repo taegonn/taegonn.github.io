@@ -82,7 +82,7 @@ profile_photos:
   <div class="tg-wrap">
     <div class="tg-film-player">
       <video
-        aria-label="What should we measure next? A 15-second silent research film"
+        aria-label="What should we measure next? A 15-second research film with English narration"
         aria-describedby="tg-film-summary"
         controls
         playsinline
@@ -91,11 +91,12 @@ profile_photos:
         width="1280"
         height="720"
       >
-        <source src="{{ '/assets/video/tg-research-abstract-15s.mp4' | relative_url }}" type="video/mp4">
+        <source src="{{ '/assets/video/tg-research-abstract-15s.mp4' | relative_url }}?v=narrated" type="video/mp4">
+        <track kind="captions" src="{{ '/assets/video/tg-research-abstract-15s.en.vtt' | relative_url }}" srclang="en" label="English captions">
         <track kind="descriptions" src="{{ '/assets/video/tg-research-abstract-15s.vtt' | relative_url }}" srclang="en" label="English visual descriptions">
-        <a href="{{ '/assets/video/tg-research-abstract-15s.mp4' | relative_url }}">Open the 15-second research film</a>
+        <a href="{{ '/assets/video/tg-research-abstract-15s.mp4' | relative_url }}?v=narrated">Open the 15-second research film</a>
       </video>
-      <button class="tg-film-play" type="button" hidden>Play film (15 sec)</button>
+      <button class="tg-film-play" type="button" hidden>Play with sound (15 sec)</button>
     </div>
     <div class="tg-film-intro">
       <h2 id="tg-film-title">What should we measure next?</h2>
