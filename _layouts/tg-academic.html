@@ -4,7 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {% assign profile_name = site.first_name | append: ' ' | append: site.last_name %} {% assign profile_description = page.description | default:
-    site.description | strip %} {% capture profile_title %}{% if page.url != '/' %}{{ page.title }} · {% endif %}{{ profile_name }}{% endcapture %}
+    site.description | strip %} {% capture profile_title %}{% if page.url == '/' %}{{ profile_name }} (노태곤){% else %}{{ page.title }} | {{
+    profile_name }}{% endif %}{% endcapture %}
     <title>{{ profile_title | escape }}</title>
     <meta name="description" content="{{ profile_description | escape }}" />
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
@@ -13,7 +14,8 @@
     <meta property="og:description" content="{{ profile_description | escape }}" />
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
     <meta property="og:image" content="{{ '/assets/img/tg-profile-20260608.jpg' | absolute_url }}" />
-    <meta name="theme-color" content="#f7f6f0" />
+    <meta name="theme-color" content="#dce3e8" />
+    <link rel="stylesheet" href="{{ '/assets/css/academic/tokens.css' | relative_url }}" />
     <link rel="stylesheet" href="{{ '/assets/css/tg-academic.css' | relative_url }}" />
     <script src="{{ '/assets/js/tg-theme.js' | relative_url }}" defer></script>
     {% if page.stylesheet %}
@@ -38,7 +40,7 @@
         </nav>
       </div>
     </header>
-    <main class="tg-wrap tg-main" id="main-content" tabindex="-1">{{ content }}</main>
+    <main class="tg-main{% if page.url != '/' %} tg-wrap{% endif %}" id="main-content" tabindex="-1">{{ content }}</main>
     <footer class="tg-site-footer">
       <div class="tg-wrap tg-footer-inner">
         <div>

@@ -20,8 +20,8 @@ stylesheet: tg-research.css
 {% assign publication_key = section[0] %}
 {% assign publication_years = site.data.publications[publication_key] | group_by: "year" | sort: "name" | reverse %}
 
-  <section class="tg-pub-section">
-    <h2>{{ section[1] }}</h2>
+  <section class="tg-pub-section" aria-labelledby="pub-{{ publication_key }}">
+    <h2 id="pub-{{ publication_key }}">{{ section[1] }}</h2>
     {% for year in publication_years %}
       <div class="tg-pub-year">
         <h3>{{ year.name }}</h3>
@@ -48,8 +48,8 @@ stylesheet: tg-research.css
                     <img src="{{ local_figure }}" alt="{{ figure.alt | escape }}" width="{{ figure.width }}" height="{{ figure.height }}" loading="lazy" decoding="async">
                   </a>
                   <figcaption>
-                    <a href="{{ figure.source_url | escape }}">{{ figure.figure_name | escape }}{% if figure.credit %} · {{ figure.credit | escape }}{% endif %} <span aria-hidden="true">↗</span></a>
-                    {% if figure.license_url %} · <a href="{{ figure.license_url | escape }}">{{ figure.license_name | escape }}</a>{% endif %}
+                    <a href="{{ figure.source_url | escape }}">{{ figure.figure_name | escape }}{% if figure.credit %}, {{ figure.credit | escape }}{% endif %}</a>
+                    {% if figure.license_url %}<a href="{{ figure.license_url | escape }}">{{ figure.license_name | escape }}</a>{% endif %}
                   </figcaption>
                 </figure>
               {% endif %}

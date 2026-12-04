@@ -8,9 +8,12 @@ nav_order: 1
 stylesheet: tg-research.css
 ---
 
-<header class="tg-page-head">
+<header class="tg-page-head tg-research-head">
   <h1>Research</h1>
-  <p>Why do patients who look similar at their first visit follow different courses? I study how repeat measurements can reveal where those trajectories begin to diverge.</p>
+  <div class="tg-research-intro">
+    <p>Why do patients who look similar at their first visit follow different courses?</p>
+    <p>I study how repeat measurements can reveal where those trajectories begin to diverge.</p>
+  </div>
 </header>
 
 <div class="tg-research-topics">
@@ -36,12 +39,11 @@ stylesheet: tg-research.css
     </div>
   </section>
 
-  <section class="tg-research-topic">
+  <section class="tg-research-topic tg-research-question">
     <h2>What should we measure next?</h2>
     <div>
       <p>For doctoral research, I want to build and validate models that combine measurements across visits, test what drives differences in progression, and identify which additional measurement would best reduce uncertainty about an individual’s course.</p>
+      <a class="tg-text-link" href="{{ '/publications/' | relative_url }}">Browse publications</a>
     </div>
   </section>
 </div>
-
-<p class="tg-research-more"><a class="tg-text-link" href="{{ '/publications/' | relative_url }}">Browse publications</a></p>

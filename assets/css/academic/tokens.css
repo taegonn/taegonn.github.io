@@ -1,0 +1,50 @@
+/* Shared Almanac palette, typography and page measures. */
+:root {
+  --paper: #dce3e8;
+  --surface: #eff3f5;
+  --ink: #172530;
+  --muted: #40515d;
+  --accent: #872854;
+  --accent-deep: #691a40;
+  --rule: #a9b6bf;
+  --rule-strong: #536571;
+  --tint: #d1dae1;
+  --button-text: #fff8fb;
+  --figure-paper: #fff;
+  --film-paper: #14212c;
+  --film-ink: #f3f6f8;
+  --film-muted: #ccd7df;
+  --film-rule: #4d5c68;
+  --sans: "Hanken Grotesk", "Segoe UI", "Malgun Gothic", system-ui, sans-serif;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --measure: 75rem;
+  --gutter: clamp(1rem, 4vw, 4rem);
+  --column-gap: clamp(1.75rem, 5vw, 4.75rem);
+}
+
+:root.tg-dark {
+  --paper: #17232d;
+  --surface: #21313d;
+  --ink: #edf2f5;
+  --muted: #c0cdd6;
+  --accent: #f0a8c6;
+  --accent-deep: #ffd0e3;
+  --rule: #44545f;
+  --rule-strong: #8a9daa;
+  --tint: #1c2b36;
+  --button-text: #2d1020;
+  --film-paper: #0e1821;
+}
+
+@media print {
+  :root,
+  :root.tg-dark {
+    --paper: Canvas;
+    --surface: Canvas;
+    --ink: #182027;
+    --muted: #36434a;
+    --accent: #32383c;
+    --rule: #b1b9bd;
+    --rule-strong: #62717a;
+  }
+}
