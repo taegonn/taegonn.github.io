@@ -3,6 +3,15 @@ layout: tg-academic
 permalink: /
 description: Tae-Gon Noh studies why patients with similar clinical findings follow different neurodegenerative trajectories.
 stylesheet: tg-home.css
+additional_portraits:
+  - file: graduation-group.webp
+    alt: A graduate in cap and gown holding flowers with four others in the lab.
+  - file: graduation-lab.webp
+    alt: A graduate and a colleague pointing to a whiteboard in the lab.
+  - file: graduation-campus.webp
+    alt: Five people celebrating graduation together on campus with flowers and a diploma.
+  - file: degree-ceremony.webp
+    alt: Two people in suits at the Pusan National University degree ceremony.
 ---
 
 <section class="tg-wrap tg-story-hero" aria-labelledby="tg-profile-name">
@@ -15,7 +24,24 @@ stylesheet: tg-home.css
     <a class="tg-button" href="{{ '/research/' | relative_url }}">Explore my research</a>
   </div>
   <figure class="tg-profile">
-    <div class="tg-portrait-crop"><img class="tg-story-portrait" src="{{ '/assets/img/tg-profile-20260608.jpg' | relative_url }}" alt="Tae-Gon Noh speaking at a lectern" width="1220" height="1466"></div>
+    {% assign photo_count = page.additional_portraits | size | plus: 1 %}
+    <div class="tg-portrait-gallery" role="region" aria-roledescription="carousel" aria-label="Profile photos">
+      <div class="tg-portrait-track" id="tg-profile-photos" tabindex="0" role="group" aria-label="Photos">
+        <div class="tg-portrait-crop" role="group" aria-roledescription="slide" aria-label="1 of {{ photo_count }}">
+          <img class="tg-story-portrait" src="{{ '/assets/img/tg-profile-20260608.jpg' | relative_url }}" alt="Tae-Gon Noh speaking at a lectern" width="1220" height="1466">
+        </div>
+        {% for photo in page.additional_portraits %}
+          <div class="tg-portrait-crop" role="group" aria-roledescription="slide" aria-label="{{ forloop.index | plus: 1 }} of {{ photo_count }}">
+            <img class="tg-group-portrait" src="{{ photo.file | prepend: '/assets/img/profile/' | relative_url }}" alt="{{ photo.alt | escape }}" width="1008" height="720" loading="lazy" decoding="async">
+          </div>
+        {% endfor %}
+      </div>
+      <div class="tg-photo-controls" hidden>
+        <button type="button" class="tg-photo-prev" aria-label="Previous photo" aria-controls="tg-profile-photos"><span aria-hidden="true">←</span></button>
+        <span class="tg-photo-count" aria-live="polite" aria-atomic="true">1 / {{ photo_count }}</span>
+        <button type="button" class="tg-photo-next" aria-label="Next photo" aria-controls="tg-profile-photos"><span aria-hidden="true">→</span></button>
+      </div>
+    </div>
     <figcaption class="tg-story-affiliation">
       Researcher, Seoul National University Hospital<br>
       Research collaborator, <a href="https://sites.google.com/usc.edu/nidll/about">USC NIDLL</a>
@@ -89,6 +115,7 @@ stylesheet: tg-home.css
   </div>
 </section>
 
+<script src="{{ '/assets/js/tg-portrait-gallery.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/tg-research-film.js' | relative_url }}" defer></script>
 
 <script type="application/ld+json">
